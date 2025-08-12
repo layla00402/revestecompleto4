@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>(RE)VESTE - História da peça</title>
+  <style>
+    * {
+      font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    }
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: white;
+    }
+
+    header {
+      background-color: rgb(60, 134, 60);
+      color: #000000;
+      padding: 10px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: nowrap;
+      height: 70px;
+      box-sizing: border-box;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 24px;
+    }
+
+    nav ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      gap: 30px;
+    }
+
+    nav li {
+      display: inline;
+    }
+
+    nav a {
+      color: black;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 20px;
+    }
+
+    main {
+      padding: 20px;
+    }
+
+    h2 {
+      margin-bottom: 10px;
+      color: #222;
+    }
+
+    .audio-container {
+      margin: 20px 0;
+      
+    }
+    
+    .audio-container audio{
+      display:block;
+      margin:0 auto;
+      width:320px;
+      max-width:90%;
+  }
+
+    .peca-info, .costureira-info {
+      display: flex;
+      align-items: flex-start;
+      gap: 15px;
+      margin-bottom: 20px;
+    }
+
+    .peca-info img, .costureira-info img {
+      flex-shrink: 0;
+    }
+
+    .peca-info h4, .costureira-info h4 {
+      margin: 0;
+      color: #222;
+      font-weight: normal;
+      line-height: 1.4;
+      text-align: justify;
+    }
+
+    footer {
+      background-color: rgb(60, 134, 60);
+      color: black;
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+    }
+
+    @media (max-width: 500px) {
+      header {
+        flex-direction: column;
+        text-align: center;
+      }
+      .peca-info, .costureira-info {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1><img src="revest.png" alt="Logo (RE)VESTE" style="width: 200px; height: 80px;"></h1>
+    <nav>
+      <ul>
+        <li><a href="galeria.html">Galeria de Bastidores</a></li>
+        <li><a href="nhistoria.html">Nossa História</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1 style="text-align: center;">História da peça.</h1>
+    <div class="audio-container">
+      <audio controls>
+        <source src="VOZ1.m4a" type="audio/mp4" style="justify-content: center;">
+      </audio>
+    </div>
+
+    <h2>Informações da peça</h2>
+    <h3 style="text-align: center;">Cropped de lacres de latas.</h3>
+    <div class="peca-info">
+      <h4>O cropped foi confeccionado a partir de lacres de latinhas de alumínio, coletados, higienizados e lixados para remover rebarbas e garantir segurança no uso.
+      Os lacres foram organizados por tamanho e tonalidade, de modo a criar um visual uniforme e harmônico. Utilizando linha de nylon resistente, cada lacre foi interligado, formando um “tecido metálico” moldado às medidas do corpo.
+      As alças e o acabamento foram feitos em cordão de crochê, proporcionando conforto e um contraste artesanal ao brilho metálico da peça. O resultado final é uma peça sustentável, estilosa e única, que combina reaproveitamento criativo de materiais com um design moderno e marcante.</h4>
+    </div>
+
+    <h2>Responsável pela criação da peça</h2>
+    <h3 style="text-align: center;">Wellydiane.</h3>
+    <div class="costureira-info">
+      <img src="welly.jpeg" alt="fotocostureira" style="width: 200px; height: auto;">
+      <h4>Wellydianne Andreia tem 19 anos e um talento que corre nas veias, herdado de gerações silenciosas que costuraram a vida com firmeza e afeto. Moradora do bairro São Francisco, no Cabo de Santo Agostinho, ela é uma jovem costureira que vem transformando retalhos em peças únicas e sonhos em realidade. Desde pequena, Wellydianne se encantava com o som da máquina de costura da mãe. Ainda criança, sentava ao lado, observando os movimentos das mãos que transformavam pedaços de pano em vestidos, saias, aventais. Aos 14, já fazia seus próprios ajustes. Aos 16, costurou sua primeira peça completa. E nunca mais parou. Hoje, com 19 anos, ela já é conhecida na comunidade pela leveza das suas criações e pelo cuidado com que trata cada detalhe. Seu pequeno ateliê improvisado fica no quarto de casa, onde organiza tecidos, linhas coloridas, moldes desenhados à mão e uma fita métrica que vive pendurada no pescoço. O espaço é simples, mas cheio de identidade assim como suas roupas.</h4>
+    </div>
+  </main>
+
+
+  <footer>
+    <p>&copy; 2025 (RE)VESTE. Todos os direitos reservados.</p>
+  </footer>
+
+</body>
+</html>
